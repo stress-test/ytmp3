@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.YtmLite" parent="android:Theme.Material.NoActionBar" />
+</resources>
